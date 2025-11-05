@@ -1,0 +1,10 @@
+/* Tailwind v4.1 import */
+@import "tailwindcss";
+
+/* custom color palette (from Vue theme) */
+:root {
+  --vt-c-white: #ffffff;
+  --vt-c-black: #181818;
+  --vt-c-indigo: #2c3e50;
+  /* ...etc */
+}
